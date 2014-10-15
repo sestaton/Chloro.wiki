@@ -4,7 +4,7 @@ Chloro is written in Perl, and the current implementation requires that you have
 
     perl -Mthreads -e 1
 
-If it prints nothing, then you can proceed with the downloading and building Chloro. If you need to install Perl, this is quite easy to set up using [perlbrew](http://perlbrew.pl/). Just copy the commands below in a terminal window.
+If it prints nothing, then you can proceed with downloading and building Chloro. If you need to install Perl, this is quite easy to set up using [perlbrew](http://perlbrew.pl/). Just copy the commands below in a terminal window.
 
     \curl -L http://install.perlbrew.pl | bash
     perlbrew install perl-5.20.1 -Dusethreads
