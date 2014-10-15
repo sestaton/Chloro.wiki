@@ -11,7 +11,7 @@ If it prints nothing, then you can proceed with downloading and building Chloro.
     perlbrew switch perl-5.20.1
     perlbrew install-cpanm
 
-This will set up a Perl in your home directory under the "perl5" directory and will ensure that you don't use the system Perl. The last command installs [cpanminus](https://metacpan.org/pod/distribution/App-cpanminus/bin/cpanm), a friendly package manager for Perl. In order to sucessfully build all of the Perl dependencies we need to install a couple of C libraries. These are very common, and likely already installed. Therefore, it won't hurt to skip this if you are impatient and want to download and work with Chloro right away. 
+This will set up Perl in your home directory under the "perl5" directory and will ensure that you don't use the system Perl. The last command installs [cpanminus](https://metacpan.org/pod/distribution/App-cpanminus/bin/cpanm), a friendly package manager for Perl. In order to sucessfully build all of the Perl dependencies we need to install a couple of C libraries. These are very common, and likely already installed. Therefore, it won't hurt to skip this if you are impatient and want to download and work with Chloro right away. 
 
 ## Installing core dependencies
 
