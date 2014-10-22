@@ -7,7 +7,8 @@ Chloro is written in Perl, and the current implementation requires that you have
 If it prints nothing, then you can proceed with downloading and building Chloro. However, I recommend using the following approach regardless (it's what I do). If you need/want to install your own Perl, this is quite easy to set up using [perlbrew](http://perlbrew.pl/). Just copy the commands below in a terminal window.
 
     \curl -L http://install.perlbrew.pl | bash
-    source ~/perl5/perlbrew/etc/bashrc
+    echo "source ~/perl5/perlbrew/etc/bashrc" >> ~/.bashrc
+    source ~/.bashrc
     perlbrew install perl-5.20.1 -Dusethreads
     perlbrew switch perl-5.20.1
     perlbrew install-cpanm
