@@ -21,4 +21,4 @@ The required libraries can be installed with MacPorts or Homebrew for Mac, or wi
 
     sudo apt-get install -qq blast2 libdb-dev libdb++-dev libxml2-dev zlib1g-dev
 
-The first package installs the legacy BLAST package, the next two install Berkeley DB (required by BioPerl, a dependency of VelvetOptimiser), and the last two are required to build the Perl module XML::LibXML, which is used by Chloro for parsing XML.
+The first package installs the legacy BLAST package, the next two install Berkeley DB (required by BioPerl, a dependency of VelvetOptimiser), and the last two commands install libraries for parsing XML.
